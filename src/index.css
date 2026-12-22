@@ -568,11 +568,12 @@ body,
 }
 
 .reel-well {
+  --reel-size: min(64vw, 242px, 34dvh);
   position: relative;
-  width: min(64vw, 242px, 34dvh);
-  aspect-ratio: 1 / 1;
+  width: var(--reel-size);
+  height: var(--reel-size);
+  flex-shrink: 0;
   border-radius: 50%;
-  padding: 10px;
   background: radial-gradient(circle at 50% 50%, #1d1f24 0%, #2d3038 78%, #8f949e 100%);
   box-shadow:
     inset 0 6px 16px rgba(0, 0, 0, 0.75),
@@ -607,9 +608,11 @@ body,
 }
 
 .reel-disc {
-  position: relative;
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: calc(var(--reel-size) - 20px);
+  height: calc(var(--reel-size) - 20px);
   border-radius: 50%;
   background:
     conic-gradient(
