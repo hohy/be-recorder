@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7e9ee"/>
+      <stop offset="50%" stop-color="#cfd3da"/>
+      <stop offset="100%" stop-color="#b6bbc4"/>
+    </linearGradient>
+    <radialGradient id="well" cx="50%" cy="50%" r="50%">
+      <stop offset="65%" stop-color="#191b1f"/>
+      <stop offset="100%" stop-color="#3c4049"/>
+    </radialGradient>
+    <linearGradient id="disc" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#f1f3f6"/>
+      <stop offset="50%" stop-color="#c9cdd6"/>
+      <stop offset="100%" stop-color="#e3e6ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#body)"/>
+  <!-- OLED bar -->
+  <rect x="210" y="54" width="234" height="68" rx="14" fill="#090b0e"/>
+  <rect x="234" y="80" width="92" height="16" rx="4" fill="#eef1f6"/>
+  <circle cx="412" cy="88" r="10" fill="#ff4d00"/>
+  <!-- Speaker dots -->
+  <g fill="#3a3e46">
+    <circle cx="88" cy="70" r="6"/><circle cx="112" cy="70" r="6"/><circle cx="136" cy="70" r="6"/>
+    <circle cx="88" cy="94" r="6"/><circle cx="112" cy="94" r="6"/><circle cx="136" cy="94" r="6"/>
+  </g>
+  <!-- Recessed wheel well -->
+  <circle cx="256" cy="284" r="160" fill="url(#well)"/>
+  <!-- Aluminum platter -->
+  <circle cx="256" cy="284" r="140" fill="url(#disc)"/>
+  <!-- Finger dimple -->
+  <circle cx="256" cy="192" r="24" fill="#aeb3bd" stroke="#8c929e" stroke-width="3"/>
+  <!-- Center spindle -->
+  <circle cx="256" cy="284" r="34" fill="#d7dbe2" stroke="#8e94a0" stroke-width="4"/>
+  <circle cx="256" cy="284" r="12" fill="#23262c"/>
+</svg>
